@@ -5,8 +5,67 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
     <title>Odin signup Form</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>hello</h1>
+    <div class="img-part">
+        <div class="logo-div">
+            <img class='logo-img' src="odin-logo.png" alt="">
+            <h1 class="logo">ODIN</h1>
+        </div>
+        <footer>Photo by Oliver Hernandez on <a href="https://www.unsplash.com" target="_blank">Unsplash</a> </footer>
+    </div>
+    <div class="form-part">
+        <section class="desc-sec">
+            <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams.</p>
+            <p class="signup-desc">Sign up <i>now</i> to get started.</p>
+            <p>You <i>know</i> you want to.</p>
+        </section>
+        <section class="form-sec">
+            <h1>Let's do this!</h1>
+            <form action="#" method="post">
+                <div class="input-name">
+                    <div>
+                        <label for="firstname">First Name</label>
+                        <input type="text" name="firstname" id="firstname" required>
+                    </div>
+                    <div>
+                        <label for="lastname">Last Name</label>
+                        <input type="text" name="lastname" id="lastname">  
+                    </div>
+                    
+                </div>
+                <div class="email-no">
+                    <div>
+                        <label for="email">Email </label>
+                        <input type="email" name="email" placeholder="abc@gmail.com" id="email">
+                    </div>
+                    <div>
+                        <label for="number">Phone Number</label>
+                        <input type="text" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" name='phone number' id="number" placeholder="10 digit no." required>
+                    </div>
+                    
+                </div>
+                <div class="input-pwd">
+                    <div>
+                        <label for="pwd">Password </label>
+                        <input type="password" id="pwd" name="password" required>
+                    </div>
+                    <div>
+                        <label for="conf-pwd">Confirm Password</label>
+                        <input type="password" id="conf-pwd" required>
+                    </div>
+                    
+                </div>   
+            </form>
+            
+        </section>
+        <section class="submit-sec">
+            <button type="submit">Create Account</button>
+            <h3>Already have an account? <a href="#">Log in</a></h3>
+        </section>
+    </div>
 </body>
 </html>
